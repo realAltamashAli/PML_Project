@@ -9,6 +9,7 @@ The goal of this project is to predict the manner in which participants performe
 
 ## Analysis Report
 You can view the analysis report of this project here:
+
 [**View Practical Machine Learning: Weight Lifting Exercise Prediction**](https://realaltamashali.github.io/PML_Project/PML_Project.html)
 
 ## Repository Contents
