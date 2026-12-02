@@ -1,6 +1,6 @@
 # Practical Machine Learning: Weight Lifting Exercise Prediction
 
-This repository contains the final project for the **Practical Machine Learning** course, part of the Data Science Specialization by Johns Hopkins University on Coursera.
+This repository contains the final project for the **Practical Machine Learning** course, part of the Data Science Specialization by Johns Hopkins University.
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
