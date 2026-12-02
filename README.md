@@ -7,6 +7,10 @@ This repository contains the final project for the **Practical Machine Learning*
 ## Project Overview
 The goal of this project is to predict the manner in which participants performed barbell lifts. This is a classification problem where the outcome is the `classe` variable, categorized into five different ways (A, B, C, D, E).
 
+## Analysis Report
+You can view the analysis report of this project here:
+[**View Practical Machine Learning: Weight Lifting Exercise Prediction**](https://realaltamashali.github.io/PML_Project/PML_Project.html)
+
 ## Repository Contents
 * **PML_Project.html**: The compiled analysis report in HTML format.
 * **PML_Project.Rmd**: The original R Markdown source code.
